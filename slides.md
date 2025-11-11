@@ -54,6 +54,30 @@ Feel free to screenshot/share/reuse this presentation
 </div>
 
 ===============================================================================
+# What is Paleomagnetism?
+- The study of Earth’s magnetic field as <b>recorded</b> in rocks.
+
+===============================================================================
+# How minerals are magnetized?
+<ul>
+  <li class="fragment"><b>Thermoremanent Magnetization (TRM): </b>igneous rocks record Earth’s magnetic field as they cool below the Curie point</li>
+  <li class="fragment"><b>Depositional Remanent Magnetization (DRM):</b> magnetic particles in sediments align with Earth’s field during deposition in aquatic environments</li>
+</ul>
+
+===============================================================================
+# Why is paleomagnetism important?
+
+<ul>
+<li class="fragment"><b>Geomagnetic reversals:</b> shows that Earth's magnetic field has flipped many times throughout its history</li>
+<li class="fragment"><b>Continental drift and plate tectonics:</b> helped confirm the theory of continental drift and reconstruct past positions of the continents</li>
+<li class="fragment"><b>Geological dating:</b> used as a relative dating tool by comparing rock records with the known magnetic reversal timescale (magnetostratigraphy)</li>
+<li class="fragment"><b>Paleofield reconstruction:</b> allows us to understand how Earth’s magnetic field has evolved over hundreds of millions of years</li>
+</ul>
+
+===============================================================================
+<img src="assets/geomag.svg" style="width: 50%" >
+
+===============================================================================
 <div class="r-stretch">
   <img src="assets/sample.svg" height=100%>
 </div>

@@ -1,4 +1,4 @@
-name: latinmag
+name: sbgf
 channels:
   - conda-forge
   - defaults
@@ -19,4 +19,4 @@ dependencies:
   # Things that need to come from pip
   - pip:
     - black[jupyter]
-    - git+https://github.com/compgeolab/magali
+    - git+https://github.com/fatiando/magali
