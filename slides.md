@@ -13,7 +13,7 @@ The reveal.js configuration can be found in index.html
 
 <h1 id="talk-title">
   
-Magali: open software for inversion and analysis of magnetic microscopy data🧲🔬
+Towards an open source tool for the magnetic microscopy community 🧲🔬
 
 </h1>
 <p id="talk-authors">
@@ -27,9 +27,9 @@ Magali: open software for inversion and analysis of magnetic microscopy data🧲
 <div class="col-large">
 
 <i class="fa fa-calendar-alt" style="margin: 0 10px 0 0"></i>
-20 of October 2025
+20 of November 2025
 <span style="margin: 0 20px"></span>
-$8^{th}$ Biennial LATINMAG Meeting | Morelia, Mexico
+SBGf Conference | Rio de Janeiro, Brazil
 
 <!-- Permission to reuse and CC-BY license logo -->
 <i class="fa fa-camera" style="margin: 0 10px 0 0"></i>
@@ -45,8 +45,7 @@ Feel free to screenshot/share/reuse this presentation
 <div class="talk-logos">
   <a href="https://www.compgeolab.org"><img src="assets/compgeolab-banner-light.svg" alt="Computer-Oriented Geoscience Lab"></a>
   <a href="https://www.iag.usp.br/"><img src="assets/iag.png" alt="Instituto de Astronomia, Geofísica e Ciências Atmosféricas"></a>
-  <a href="https://www.iag.usp.br/"><img src="assets/latinmag_logo.jpg" alt="Logo LATINMAG"></a>
-  <!-- <a href="https://www.usp.br/"><img src="assets/usp.png" alt="Universidade de São Paulo"></a> -->
+  <a href="https://www.usp.br/"><img src="assets/sbgflogo.webp" alt="Universidade de São Paulo"></a>
 </div>
 </div>
 
@@ -60,7 +59,7 @@ Feel free to screenshot/share/reuse this presentation
 ===============================================================================
 # How minerals are magnetized?
 <ul>
-  <li class="fragment"><b>Thermoremanent Magnetization (TRM): </b>igneous rocks record Earth’s magnetic field as they cool below the Curie point</li>
+  <li class="fragment"><b>Thermoremanent Magnetization (TRM): </b>igneous rocks record Earth’s magnetic field as they cool below the Curie point (e.g. pure Magnetite: <b>580°C</b>)</li>
   <li class="fragment"><b>Depositional Remanent Magnetization (DRM):</b> magnetic particles in sediments align with Earth’s field during deposition in aquatic environments</li>
 </ul>
 
@@ -73,9 +72,6 @@ Feel free to screenshot/share/reuse this presentation
 <li class="fragment"><b>Geological dating:</b> used as a relative dating tool by comparing rock records with the known magnetic reversal timescale (magnetostratigraphy)</li>
 <li class="fragment"><b>Paleofield reconstruction:</b> allows us to understand how Earth’s magnetic field has evolved over hundreds of millions of years</li>
 </ul>
-
-===============================================================================
-<img src="assets/geomag.svg" style="width: 50%" >
 
 ===============================================================================
 <div class="r-stretch">
@@ -633,7 +629,7 @@ Contact:
 <br>
 Source code for this presentation:
 <br>
-[github.com/YagoMCastro/latinmag-magali-presentation](https://github.com/YagoMCastro/latinmag-magali-presentation)
+[github.com/YagoMCastro/sbgf-magali-presentation](https://github.com/YagoMCastro/sbgf-magali-presentation)
 
 <i class="fab fa-creative-commons"></i><i class="fab fa-creative-commons-by"></i>
 <br>
