@@ -131,19 +131,6 @@ Feel free to screenshot/share/reuse this presentation
 </div>
 
 ===============================================================================
-<img src="assets/bellon_result_1.png" style="width: 80%; padding-top: 10rem;">
-
-
-===============================================================================
-<img src="assets/bellon_result_2.png" style="width: 80%; padding-top: 10rem;">
-
-===============================================================================
-<img src="assets/bellon_result_3.png" style="width: 80%">
-
-===============================================================================
-<img src="assets/bellon_result_4.png" style="width: 80%">
-
-===============================================================================
 <img src="assets/paper_1.png" style="width: 80%" >
 <img src="assets/paper_2.png" style="width: 80%" >
 
